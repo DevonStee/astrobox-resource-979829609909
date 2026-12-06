@@ -3,9 +3,10 @@
     "id": "979829609909",
     "restype": "watchface",
     "name": "MD CAIRN",
-    "description": "MD CAIRN_蓝杏垒石_可换快捷键\n三块小石头分别放快捷应用, 可以自己换, 大石头看时分和步数.\n目前支持小米手环 10 / 11，后续支持 Pro\n想看动态效果、AOD 和使用方法, 可以移步小红书 @叫我Brin就好",
+    "description": "MD CAIRN_蓝杏垒石_可换快捷键\n\n小石头分别放快捷应用, 有非常多的选择\n\n## 支持设备\n- 小米手环 10 / 11（含 NFC）\n- 小米手环 9 Pro / 10 Pro\n- REDMI Watch 6\n- REDMI Watch 5\n\n想看动态效果、AOD 和使用方法, 可以移步小红书 **@叫我Brin就好**",
     "preview": [
-      "media/03-预览-功能状态.png",
+      "media/00-预览-多设备.png",
+      "media/03b-预览-快捷键.png",
       "media/04-预览-功能状态.png"
     ],
     "icon": "media/01-图标-1比1.png",
@@ -25,6 +26,50 @@
     }
   ],
   "downloads": {
+    "xmb9p": {
+      "version": "1.0.0",
+      "file_name": "downloads/MD Cairn Pro.face",
+      "versionCode": 65536,
+      "updatelogs": [
+        {
+          "version": "1.0.0",
+          "content": "新增小米手环 9 Pro / 10 Pro"
+        }
+      ]
+    },
+    "xmb10p": {
+      "version": "1.0.0",
+      "file_name": "downloads/MD Cairn Pro.face",
+      "versionCode": 65536,
+      "updatelogs": [
+        {
+          "version": "1.0.0",
+          "content": "新增小米手环 9 Pro / 10 Pro"
+        }
+      ]
+    },
+    "xmrw6": {
+      "version": "1.0.0",
+      "file_name": "downloads/MD Cairn RW6.face",
+      "versionCode": 65536,
+      "updatelogs": [
+        {
+          "version": "1.0.0",
+          "content": "新增 REDMI Watch 6 / REDMI Watch 5"
+        }
+      ]
+    },
+    "xmrw5": {
+      "version": "1.0.0",
+      "file_name": "downloads/MD Cairn RW6.face",
+      "versionCode": 65536,
+      "updatelogs": [
+        {
+          "version": "1.0.0",
+          "content": "新增 REDMI Watch 6 / REDMI Watch 5"
+        }
+      ]
+    },
     "xmb10": {
       "version": "1.0.0",
       "file_name": "downloads/MD Cairn.face",
