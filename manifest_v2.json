@@ -92,6 +92,12 @@
     }
   },
   "ext": {
+    "i18n": {
+      "en": {
+        "name": "MD CAIRN",
+        "description": "MD CAIRN — blue and apricot stacked stones, customizable shortcuts\n\nEach little stone holds a shortcut app, with lots of choices\n\n## Supported devices\n- Xiaomi Smart Band 10 / 11 (incl. NFC)\n- Smart Band 9 Pro / 10 Pro\n- REDMI Watch 6\n- REDMI Watch 5\n\nTo see the animations, AOD and how to use it, head over to Xiaohongshu (RedNote) **@叫我Brin就好**"
+      }
+    },
     "enableAstroBoxCreatorFeatures": true
   }
 }
